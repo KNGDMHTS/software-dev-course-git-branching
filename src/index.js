@@ -1,4 +1,5 @@
 //Bradley Stout - 8/24/2026
+//This application prints "Hello world!" and prints the numbers 0 - 9.
 
 console.log("Hello world!");
 
